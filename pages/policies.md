@@ -38,7 +38,7 @@ Links to applets, plug-ins, or other applications required to access content pro
 
 The [Freedom of Information Act (FOIA)](https://www.justice.gov/oip/freedom-information-act-5-usc-552) provides the public the right to request access to records from any federal government agency. Federal agencies are required to disclose any information requested under the FOIA unless it falls under one of nine exemptions, which protect interests such as personal privacy, national security, and law enforcement.
 
-Individuals wishing to file a request for records under the FOIA should email their request to foiarequest@restorethegulf.gov or mail it to the Gulf Coast Ecosystem Restoration Council, 1800 F Street, NW, Washington, DC 20405. The email subject line or the letter/envelope should include the words "FOIA Request."
+Individuals wishing to file a request for records under the FOIA should email their request to [foiarequest@restorethegulf.gov](mailto:foiarequest@restorethegulf.gov) or mail it to the Gulf Coast Ecosystem Restoration Council, 1800 F Street, NW, Washington, DC 20405. The email subject line or the letter/envelope should include the words "FOIA Request."
 
 FOIA requests should include the following:
 
