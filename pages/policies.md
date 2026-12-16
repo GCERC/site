@@ -3,7 +3,6 @@ title: Policies
 sidenav: false
 cms: true
 ---
-
 ## Accessibility statement
 
 We design our web pages to meet or exceed the Section 508 standards, which are the technical requirements that ensure we’re complying with [federal Section 508 law](https://www.regulations.gov/accessibility). We also conform to the [World Wide Web Consortium (W3C)](https://www.w3.org/) and their industry standard [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/). We meet Level AA standards, which means our content is accessible to most people in most circumstances. We continually modify our websites to ensure the information, features and content are accessible to persons with disabilities.
@@ -12,10 +11,10 @@ We design our web pages to meet or exceed the Section 508 standards, which are t
 
 If you experience difficulty accessing any resources or content on this site, please contact us at RestoreCouncil@restorethegulf.gov and include:
 
-- The nature of your accessibility problem
-- The URL of the page the inaccessible content was found on
-- The preferred format in which you want to receive any materials
-- Your contact information (email, phone or address)
+* The nature of your accessibility problem
+* The URL of the page the inaccessible content was found on
+* The preferred format in which you want to receive any materials
+* Your contact information (email, phone or address)
 
 We will work diligently to provide you with accessible content that addresses your issues.
 
@@ -23,29 +22,29 @@ We will work diligently to provide you with accessible content that addresses yo
 
 Telecommunications Relay Services (TRS) allow persons who are deaf, hard of hearing, deafblind, or have speech disabilities to communicate by telephone in a manner that is functionally equivalent to telephone services used by persons without such disabilities.
 
-- [List of TRS services](https://www.fcc.gov/trs) (FCC.gov)
+* [List of TRS services](https://www.fcc.gov/trs) (FCC.gov)
 
 ### Accessibility aids: plug-ins and file viewers
 
 Links to applets, plug-ins, or other applications required to access content provided on our web pages are available and linked below. Most of these links are to non-government sources. We do not endorse any of these products; they are provided for your convenience. Address questions about a particular plug-in or file viewer to the respective vendor.
 
-- Adobe Acrobat: Use [Adobe Acrobat](https://get.adobe.com/reader/) to read Portable Document Format (PDF) files.
-- Microsoft Word: Microsoft offers [Doc Viewer](https://apps.microsoft.com/detail/9n69kfjds28z) and other converter programs to enable those who do not have Word to open and view Word files.
-- Microsoft Excel: Microsoft offers [XLS Viewer Free](https://apps.microsoft.com/search?query=XLS+viewer+free&hl=en-us&gl=US) to enable those who do not have Excel to view Excel files.
-- Microsoft PowerPoint: Microsoft offers a [PPTX Viewer](https://apps.microsoft.com/detail/9np64t9094lb) to enable those who do not have PowerPoint to view PowerPoint files.
-- WinZip: Zip files are single files, sometimes called “archives,” that contain one or more compressed files. Files with this extension (.zip) require [WinZip](https://www.winzip.com/en/download/winzip/) to open and extract them.
+* Adobe Acrobat: Use [Adobe Acrobat](https://get.adobe.com/reader/) to read Portable Document Format (PDF) files.
+* Microsoft Word: Microsoft offers [Doc Viewer](https://apps.microsoft.com/detail/9n69kfjds28z) and other converter programs to enable those who do not have Word to open and view Word files.
+* Microsoft Excel: Microsoft offers [XLS Viewer Free](https://apps.microsoft.com/search?query=XLS+viewer+free&hl=en-us&gl=US) to enable those who do not have Excel to view Excel files.
+* Microsoft PowerPoint: Microsoft offers a [PPTX Viewer](https://apps.microsoft.com/detail/9np64t9094lb) to enable those who do not have PowerPoint to view PowerPoint files.
+* WinZip: Zip files are single files, sometimes called “archives,” that contain one or more compressed files. Files with this extension (.zip) require [WinZip](https://www.winzip.com/en/download/winzip/) to open and extract them.
 
 ## Freedom of Information Act (FOIA)
 
 The [Freedom of Information Act (FOIA)](https://www.justice.gov/oip/freedom-information-act-5-usc-552) provides the public the right to request access to records from any federal government agency. Federal agencies are required to disclose any information requested under the FOIA unless it falls under one of nine exemptions, which protect interests such as personal privacy, national security, and law enforcement.
 
-Individuals wishing to file a request for records under the FOIA should email their request to RestoreCouncil@restorethegulf.gov or mail it to the Gulf Coast Ecosystem Restoration Council, 1800 F Street, NW, Washington, DC 20405. The email subject line or the letter/envelope should include the words "FOIA Request."
+Individuals wishing to file a request for records under the FOIA should email their request to foiarequest@restorethegulf.gov or mail it to the Gulf Coast Ecosystem Restoration Council, 1800 F Street, NW, Washington, DC 20405. The email subject line or the letter/envelope should include the words "FOIA Request."
 
 FOIA requests should include the following:
 
-- A description of the records sought with enough detail to enable Council staff to locate them with a reasonable effort. To the extent possible, you should include specific information such as the subject matter, date, title or name, author, and/or recipient of the desired records.
-- The requester's name, mailing address, and email address.
-- The requester's agreement to pay all applicable fees.
+* A description of the records sought with enough detail to enable Council staff to locate them with a reasonable effort. To the extent possible, you should include specific information such as the subject matter, date, title or name, author, and/or recipient of the desired records.
+* The requester's name, mailing address, and email address.
+* The requester's agreement to pay all applicable fees.
 
 ## Equal employment
 
@@ -77,24 +76,24 @@ Any services not expressly listed above, such as any connected services, are exc
 
 The following test types are not authorized:
 
-- User interface bugs or typos.
-- Network denial of service (DoS or DDoS) tests.
-- Physical testing (e.g. office access, open doors, tailgating), social engineering (e.g. phishing, vishing), or any other non-technical vulnerability testing.
-- Brute Force Attacks against login interfaces.
+* User interface bugs or typos.
+* Network denial of service (DoS or DDoS) tests.
+* Physical testing (e.g. office access, open doors, tailgating), social engineering (e.g. phishing, vishing), or any other non-technical vulnerability testing.
+* Brute Force Attacks against login interfaces.
 
 If you encounter any of the below on our systems while testing within the scope of this policy, stop your test and notify us at RestoreCouncil@restorethegulf.gov immediately. Disclosure of the following may not be made to any third party:
 
-- Personally identifiable information (PII).
-- Financial information (e.g. credit card or bank account numbers).
-- Proprietary information or trade secrets of companies of any party.
+* Personally identifiable information (PII).
+* Financial information (e.g. credit card or bank account numbers).
+* Proprietary information or trade secrets of companies of any party.
 
 ### Guidelines
 
 Security researchers shall:
 
-- Make every effort to avoid privacy violations, degradation of user experience, disruption to production systems, and destruction or manipulation of data.
-- Only use exploits to the extent necessary to confirm a vulnerability. Do not use an exploit to compromise or exfiltrate data, establish command line access and/or persistence, or use the exploit to “pivot” to other systems. Once you’ve established that a vulnerability exists, or encountered any of the sensitive data outlined above, you must stop your test and notify us immediately.
-- Keep confidential any information about discovered vulnerabilities for up to 90 calendar days after you have notified the Council. For details, please review Coordinated Disclosure.
+* Make every effort to avoid privacy violations, degradation of user experience, disruption to production systems, and destruction or manipulation of data.
+* Only use exploits to the extent necessary to confirm a vulnerability. Do not use an exploit to compromise or exfiltrate data, establish command line access and/or persistence, or use the exploit to “pivot” to other systems. Once you’ve established that a vulnerability exists, or encountered any of the sensitive data outlined above, you must stop your test and notify us immediately.
+* Keep confidential any information about discovered vulnerabilities for up to 90 calendar days after you have notified the Council. For details, please review Coordinated Disclosure.
 
 The Council is committed to acknowledging receipt of the report within 5 business days.
 
@@ -112,13 +111,13 @@ If you conduct your security research and vulnerability disclosure activities in
 
 You can email vulnerability reports to RestoreCouncil@restorethegulf.gov.
 
-_Note: We do not support PGP-encrypted emails. Do not share sensitive information through email. If you believe it is necessary to share sensitive information with us, please indicate as such on the report and the Council will reach out to establish a more secure method._
+*Note: We do not support PGP-encrypted emails. Do not share sensitive information through email. If you believe it is necessary to share sensitive information with us, please indicate as such on the report and the Council will reach out to establish a more secure method.*
 
 Reports should include:
 
-- Description of the location and potential impact of the vulnerability.
-- A detailed description of the steps required to reproduce the vulnerability. Proof of concept (POC) scripts, screenshots, and screen captures are all helpful. Please use extreme care to properly label and protect any exploit code.
-- Any technical information and related materials we would need to reproduce the issue.
+* Description of the location and potential impact of the vulnerability.
+* A detailed description of the steps required to reproduce the vulnerability. Proof of concept (POC) scripts, screenshots, and screen captures are all helpful. Please use extreme care to properly label and protect any exploit code.
+* Any technical information and related materials we would need to reproduce the issue.
 
 Please keep your vulnerability reports current by sending us any new information as it becomes available. We may share your vulnerability reports with [US-CERT](https://www.cisa.gov/), as well as any affected vendors or open source projects.
 
