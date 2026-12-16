@@ -9,5 +9,6 @@ cms: true
 ---
 ## Plans by Fiscal Year
 
+* Fiscal Year 2026 \[XML]
 * [Fiscal Year 2025](/~assets/documents/gcerc_fy25_final.docx) [[XML](/~assets/documents/gcerc_fy25_final.xml)]
 * [Fiscal Year 2024](/~assets/documents/gcerc_fy24_final.docx)
